@@ -1,5 +1,5 @@
-# Experiment 7: PL/SQL – Variables, Control Structures and Loops
-
+ PL/SQL – Variables, Control Structures and Loops
+developed by:s.pooja abirami
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
 
